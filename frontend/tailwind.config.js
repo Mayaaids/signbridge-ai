@@ -14,7 +14,7 @@ export default {
           200: '#ddd6fe',
           300: '#c4b5fd',
           400: '#a78bfa',
-          500: '#8b5cf6', # Primary Indigo/Purple accent
+          500: '#8b5cf6', // Primary Indigo/Purple accent
           600: '#7c3aed',
           700: '#6d28d9',
           800: '#5b21b6',
@@ -24,7 +24,7 @@ export default {
           50: '#f8fafc',
           100: '#f1f5f9',
           800: '#1e293b',
-          900: '#0f172a', # Primary dark mode background
+          900: '#0f172a', // Primary dark mode background
           950: '#020617'
         }
       },

@@ -10,8 +10,6 @@
     "preview": "vite preview"
   },
   "dependencies": {
-    "@mediapipe/camera_utils": "^0.4.1617200135",
-    "@mediapipe/hands": "^0.4.1675469240",
     "axios": "^1.7.2",
     "canvas-confetti": "^1.9.3",
     "lucide-react": "^0.395.0",
